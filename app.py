@@ -5,6 +5,8 @@ from flask_sqlalchemy import SQLAlchemy
 from datetime import datetime
 
 
+import utils.transport
+import utils.session
 # Creating flask app
 app = Flask(__name__)
 Scss(app)
